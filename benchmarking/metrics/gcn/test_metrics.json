@@ -1,0 +1,22 @@
+{
+    "default_threshold": 0.5,
+    "optimal_threshold": 0.5480666756629944,
+    "default_metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1": 0.6666666666666666,
+        "auc": 0.9334709853490376,
+        "aupr": 0.9274039057710629,
+        "threshold": 0.5
+    },
+    "optimal_metrics": {
+        "accuracy": 0.8627118644067797,
+        "precision": 0.8525535420098846,
+        "recall": 0.8771186440677966,
+        "specificity": 0.8483050847457627,
+        "f1": 0.8646616541353384,
+        "auc": 0.9334709853490376,
+        "aupr": 0.9274039057710629,
+        "threshold": 

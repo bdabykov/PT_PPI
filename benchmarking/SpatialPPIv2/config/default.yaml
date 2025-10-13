@@ -1,0 +1,53 @@
+use_cuda: True
+seed: 2032
+
+basic:
+    # Embedding of the sequence
+    # Option: 'Rostlab/prot_bert', 'Rostlab/prot_t5_xl_uniref50', 'esm2_t33_650M_UR50D', 'onehot'
+    embedding: Rostlab/prot_t5_xl_uniref50
+
+    # Device of embedder
+    embedder_device: cuda 
+
+    # Distance threshold of residue contact
+    distance_threshold: 8
+
+
+dataset:
+    train: 
+        # Path to pdbs
+        data_root:  /path/to/data_benchmark_spatialppi  # training set
+        # data_root:  /path/to/data_benchmark_spatialppi # test set
+
+        # Path to datasets
+        path: /path/to/train_spatialppi_format.csv  # full train 
+        type: csv
+    val:
+        # Path to pdbs 
+        # data_root:  /path/to/pdbs4dmasif_by_chains # full set 
+        data_root:  /path/to/data_benchmark_spatialppi
+
+        # Path to datasets
+        path: /path/to/val_spatialppi_format.csv
+        type: csv
+    test:
+        # Path to pdbs
+        # data_root:  /home/arteaga/mfe/data/pdbs4dmasif_by_chains  # full set 
+        data_root:  /path/to/data_benchmark_spatialppi
+        # Path to datasets
+        path: /path/to/test_spatialppi_format.csv
+        type: csv
+
+
+trainer:
+    strategy: auto
+    accelerator: gpu
+    batch_size: 4
+    lr: 0.0001
+    devices: 1
+    precision: 16
+    max_epochs: 10
+    loader_workers: 0
+    test_workers: 0
+    check_val_every_n_epoch: 1
+    accumulate_grad_batches: 8

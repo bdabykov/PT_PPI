@@ -1,0 +1,31 @@
+{
+    "model_type": "GAT",
+    "model_path": "/home/arteaga/ppi_gnn/gat_best_cpu.pth",
+    "class_distribution": {
+        "positive": 1180,
+        "negative": 1180,
+        "total": 2360
+    },
+    "default_threshold": 0.5,
+    "optimal_threshold": 0.5183249115943909,
+    "default_metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "specificity": 0.0,
+        "f1": 0.6666666666666666,
+        "auc": 0.9048344584889401,
+        "aupr": 0.885938847224936,
+        "threshold": 0.5
+    },
+    "optimal_metrics": {
+        "accuracy": 0.8355932203389831,
+        "precision": 0.8074534161490683,
+        "recall": 0.8813559322033898,
+        "specificity": 0.7898305084745763,
+        "f1": 0.8427876823338736,
+        "auc": 0.9048344584889401,
+        "aupr": 0.885938847224936,
+        "threshold": 0.5183249115943909
+    }
+}
